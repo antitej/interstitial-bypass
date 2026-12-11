@@ -1,0 +1,10 @@
+{
+  "name": "interstitial-bypass",
+  "version": "1.0.0",
+  "license": "MIT",
+  "type": "commonjs",
+  "dependencies": {
+    "@napi-rs/canvas": "^1.2.1",
+    "jsdom": "^31.0.1"
+  }
+}
