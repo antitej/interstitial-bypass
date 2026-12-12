@@ -32,6 +32,9 @@ python tej.py "https://nopecha.com/captcha/cloudflare"
 # Showcase
 ![demo](assets/terminal.gif)
 
+# Credits
+Inspired by [sexfrance/Cloudflare-Bypass](https://github.com/sexfrance/Cloudflare-Bypass).
+
 # Disclaimer
 For educational and research purposes only. The owner is not responsible for any misuse.
 
