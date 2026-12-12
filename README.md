@@ -1,3 +1,5 @@
+Solves Cloudflare interstitial and full-page managed challenges over raw HTTP requests and returns a valid `cf_clearance` cookie, with no browser required.
+
 # Requirements
 ```
 pip install -r requirements.txt
@@ -10,16 +12,21 @@ cd shim && npm install
 ```python
 from solver import ShimSolver
 
+cf = ShimSolver("https://nopecha.com/captcha/cloudflare")
+report = cf.solve()
+print(report["cf_clearance"]["value"])
+
+# other
 cf = ShimSolver("https://www.scrapingcourse.com/cloudflare-challenge")
 report = cf.solve()
 print(report["cf_clearance"]["value"])
 
 # follow up requests
-response = cf.session.get("https://www.scrapingcourse.com/cloudflare-challenge", timeout=10)
+response = cf.session.get("https://nopecha.com/captcha/cloudflare", timeout=10)
 ```
 
 ```
-python tej.py "https://www.scrapingcourse.com/cloudflare-challenge"
+python tej.py "https://nopecha.com/captcha/cloudflare"
 ```
 
 # Showcase

@@ -92,7 +92,7 @@ def main():
     if os.name == "nt":
         os.system("")
     ap = argparse.ArgumentParser()
-    ap.add_argument("url")
+    ap.add_argument("url", nargs="?", default="https://nopecha.com/captcha/cloudflare")
     ap.add_argument("--proxy", default=None)
     ap.add_argument("--timeout", type=int, default=120)
     ap.add_argument("--timeout-ms", type=int, default=90000)
