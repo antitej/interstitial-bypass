@@ -25,4 +25,12 @@ python tej.py "https://www.scrapingcourse.com/cloudflare-challenge"
 # Showcase
 ![demo](assets/terminal.gif)
 
-discord: sqnq
+# Disclaimer
+For educational and research purposes only. The owner is not responsible for any misuse.
+
+# Donate
+- **LTC:** `LbDG5BE3foVsfK6JRsSc7UtBVX4DqYYKXN`
+- **ETH:** `0x09897614D04614ce77952814a7Ee89791f2dAB3a`
+- **USDC (Base):** `0x09897614D04614ce77952814a7Ee89791f2dAB3a`
+
+discord: [tejv](https://discord.com/users/881562826647408660)
